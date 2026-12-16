@@ -5,6 +5,7 @@
 <p align="center"><strong>Old-skool cartoons. Cut from felt. Rendered from code.</strong></p>
 
 <p align="center">
+  <a href="https://properjobbeys.co.uk/">Website</a> ·
   <a href="https://www.youtube.com/@RichietheBirminghamShaman">YouTube</a> ·
   <a href="mailto:proper.job.beys@gmail.com">Email</a>
 </p>
@@ -40,3 +41,5 @@ Email [proper.job.beys@gmail.com](mailto:proper.job.beys@gmail.com) and tell us 
 ## Follow along
 
 The first episode is on its way to [YouTube](https://www.youtube.com/@RichietheBirminghamShaman). Subscribe and you won't miss it.
+
+Meet the characters, see how it's all made and catch up on the news at [properjobbeys.co.uk](https://properjobbeys.co.uk/).
