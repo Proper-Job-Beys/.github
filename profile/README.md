@@ -5,7 +5,8 @@
 <p align="center"><strong>Old-skool cartoons. Cut from felt. Rendered from code.</strong></p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@RichietheBirminghamShaman">YouTube</a>
+  <a href="https://www.youtube.com/@RichietheBirminghamShaman">YouTube</a> ·
+  <a href="mailto:proper.job.beys@gmail.com">Email</a>
 </p>
 
 ---
@@ -24,6 +25,17 @@ Proper Job Beys make short animated films that look like the cartoons you grew u
 - **No animation software.** The films are drawn frame by frame by our own Python code, so a character looks the same in every episode.
 - **Proper puppet rules.** Simple, jerky, handmade movement, the way those old shows did it.
 - **Birmingham is the star.** Each story happens somewhere real, starting with Sutton Park.
+
+## Work with us
+
+We're open to offers, big or small:
+
+- **TV and streaming.** Got a channel with a gap in it? Richie and the trolls would love to fill it.
+- **Merch.** T-shirts, posters, stickers, bucket hats. If it can be made of felt, even better.
+- **Collaborations.** Musicians, DJs, voice actors, animators, writers, festivals and Birmingham venues.
+- **Anything else.** If it's daft and it might work, we want to hear it.
+
+Email [proper.job.beys@gmail.com](mailto:proper.job.beys@gmail.com) and tell us what you've got in mind.
 
 ## Follow along
 
